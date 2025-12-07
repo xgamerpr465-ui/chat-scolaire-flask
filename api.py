@@ -682,4 +682,8 @@ if __name__ == "__main__":
     import os
     port = int(os.environ.get("PORT", 5000))  # Render fournit PORT
     app.run(host="0.0.0.0", port=port)
+<<<<<<< HEAD
+=======
+
+>>>>>>> 37644f7d112224de1961f265be496da02f0b2d74
 

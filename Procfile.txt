@@ -1,1 +1,1 @@
-web: gunicorn site api:app
+web: gunicorn api:app
